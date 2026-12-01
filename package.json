@@ -36,8 +36,8 @@
     "byok"
   ],
   "devDependencies": {
-    "@playwright/cli": "0.1.22",
-    "addons-linter": "10.14.0",
-    "selenium-webdriver": "4.51.0"
+    "@playwright/cli": "0.1.25",
+    "addons-linter": "10.16.0",
+    "selenium-webdriver": "4.54.0"
   }
 }
